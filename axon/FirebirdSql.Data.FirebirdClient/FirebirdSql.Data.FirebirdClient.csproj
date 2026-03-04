@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>FirebirdSql.Data.FirebirdClient</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>Preview</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="FirebirdSql.Data.Entity.ProviderManifest.xml" />
+    <None Remove="FirebirdSql.Data.Schema.FbMetaData.xml" />
+    <None Remove="FirebirdSql.Data.Entity.StoreSchemaDefinition.ssdl" />
+    <None Remove="FirebirdSql.Data.Entity.StoreSchemaDefinitionVersion3.ssdl" />
+    <None Remove="FirebirdSql.Data.Entity.StoreSchemaMapping.msl" />
+    <None Remove="FirebirdSql.Data.Entity.StoreSchemaMappingVersion3.msl" />
+    <EmbeddedResource Include="FirebirdSql.Data.Entity.ProviderManifest.xml" />
+    <EmbeddedResource Include="FirebirdSql.Data.Schema.FbMetaData.xml" />
+    <EmbeddedResource Include="FirebirdSql.Data.Entity.StoreSchemaDefinition.ssdl" />
+    <EmbeddedResource Include="FirebirdSql.Data.Entity.StoreSchemaDefinitionVersion3.ssdl" />
+    <EmbeddedResource Include="FirebirdSql.Data.Entity.StoreSchemaMapping.msl" />
+    <EmbeddedResource Include="FirebirdSql.Data.Entity.StoreSchemaMappingVersion3.msl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Numerics" />
+  </ItemGroup>
+</Project>
